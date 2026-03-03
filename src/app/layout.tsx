@@ -5,24 +5,23 @@ import { Footer } from "@/components/layout/Footer";
 import { StickyCTA } from "@/components/layout/StickyCTA";
 
 export const metadata: Metadata = {
-  title: "Real Hygiene Pvt. Ltd. | Premium Indian Spices & Agro Commodities",
+  title: "Real Hygiene Pvt. Ltd. | Sterile Medical Bandages & Orthopedic Supplies Manufacturer",
   description:
-    "Real Hygiene Pvt. Ltd. — FSSAI, HACCP, ISO & KOSHER certified Indian agri exporter from Visnagar, Gujarat. Bulk spices, oil seeds, millets & dehydrated products exported to 11+ countries.",
+    "Real Hygiene Pvt. Ltd., based in Mehsana Gujarat, manufactures and exports clinical bandages, sterile dressings and orthopedic supports to global healthcare buyers.",
   keywords: [
-    "Indian agri exporter",
-    "spices export India",
-    "bulk spice supplier India",
-    "FSSAI certified spice exporter",
-    "cumin export Gujarat",
-    "oil seeds exporter India",
-    "millets exporter India",
-    "HACCP certified exporter",
-    "Unjha spice exporter",
-    "Gujarat agri export company",
+    "sterile medical supplies exporter India",
+    "orthopedic bandage manufacturer Gujarat",
+    "hospital dressing export supplier",
+    "elastic adhesive bandage export",
+    "plaster of paris bandages India",
+    "surgical dressings supplier",
+    "medical consumables manufacturer",
+    "Real Hygiene Pvt. Ltd.",
+    "bulk medical supplies Gujarat",
   ],
   openGraph: {
-    title: "Real Hygiene Pvt. Ltd. | Premium Indian Spices & Agro Commodities",
-    description: "FSSAI, HACCP, ISO & KOSHER certified Indian agri exporter from Visnagar, Gujarat.",
+    title: "Real Hygiene Pvt. Ltd. | Sterile Medical Bandages & Orthopedic Supplies",
+    description: "Manufactures and exports clinical bandages, sterile dressings and orthopedic supports to global healthcare buyers.",
     type: "website",
   },
 };

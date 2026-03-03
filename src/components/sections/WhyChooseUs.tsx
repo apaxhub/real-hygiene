@@ -6,23 +6,23 @@ import { ShieldCheck, Leaf, Globe2, Activity } from "lucide-react";
 
 const features = [
     {
-        title: "Unjha Origin Sourcing",
-        description: "Located at the epicenter of Asia's spice trade. We bypass middlemen, ensuring first-pick quality from pristine Mahesana farms.",
-        icon: Leaf,
-    },
-    {
-        title: "100% Traceability",
-        description: "Every shipment is coded. We can trace your bulk order back to the exact farming community that grew it.",
-        icon: Activity,
-    },
-    {
-        title: "MRL & Aflatoxin Safe",
-        description: "Processed in advanced HACCP facilities with strict Sortex cleaning, eliminating physical and chemical impurities.",
+        title: "Gujarat Manufacturing Hub",
+        description: "Operating from our advanced facility in Mahesana, we maintain complete control over the production of all medical dressings and bandages.",
         icon: ShieldCheck,
     },
     {
-        title: "Private Label Ready",
-        description: "From 50kg bulk gunny bags to 100g retail stand-up pouches, we adapt to your specific import and branding requirements.",
+        title: "Clinical Sterility",
+        description: "Every batch undergoes rigorous quality assurance and bio-burden testing to ensure maximum safety in hospital environments.",
+        icon: Activity,
+    },
+    {
+        title: "ISO 9001 GMP Certified",
+        description: "Manufactured in Schedule-M compliant facilities, ensuring all products meet strict domestic and international healthcare guidelines.",
+        icon: ShieldCheck,
+    },
+    {
+        title: "Bulk Hospital Supply",
+        description: "Engineered for high-volume export. From wholesale carton packaging to customized clinical labeling, we adapt to institutional needs.",
         icon: Globe2,
     },
 ];
@@ -31,26 +31,26 @@ export function WhyChooseUs() {
     return (
         <section className="py-32 bg-surface relative overflow-hidden">
 
-            {/* Decorative Spice floats */}
+            {/* Decorative Floating trust elements */}
             <motion.div
                 animate={{ y: [0, -20, 0], rotate: [0, 10, 0] }}
                 transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute top-24 -left-10 w-40 h-40 opacity-80 mix-blend-multiply pointer-events-none hidden lg:block"
+                className="absolute top-24 -left-10 w-44 h-44 opacity-80  pointer-events-none hidden lg:block"
             >
-                <Image src="/assets/spices/cinnamon.png" alt="" fill className="object-contain" />
+                <Image src="/assets/floating/sleek_stethoscope.png" alt="Medical standard" fill className="object-contain" />
             </motion.div>
 
             <motion.div
                 animate={{ y: [0, 20, 0], rotate: [0, -15, 0] }}
                 transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute bottom-10 right-10 w-32 h-32 opacity-90 mix-blend-multiply pointer-events-none hidden xl:block z-0"
+                className="absolute bottom-10 right-10 w-40 h-40 opacity-90  pointer-events-none hidden xl:block z-0"
             >
-                <Image src="/assets/spices/anise.png" alt="" fill className="object-contain" />
+                <Image src="/assets/floating/medical_trust_shield.png" alt="Trust Guarantee" fill className="object-contain" />
             </motion.div>
 
             <div className="container mx-auto px-4 md:px-8 max-w-6xl relative z-10">
                 <div className="text-center max-w-3xl mx-auto mb-20">
-                    <p className="text-[11px] font-bold tracking-widest text-primary uppercase mb-4">The Tattvam Standard</p>
+                    <p className="text-[11px] font-bold tracking-widest text-primary uppercase mb-4">The Real Hygiene Standard</p>
                     <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-fg mb-6 tracking-tight leading-[1.1]">
                         We Don't Just Export.<br />
                         <span className="text-muted font-medium italic">We Engineer Quality.</span>
@@ -69,8 +69,8 @@ export function WhyChooseUs() {
                         className="relative h-[600px] rounded-3xl overflow-hidden group"
                     >
                         <Image
-                            src="/assets/gallery/farm-1.png"
-                            alt="Harvest"
+                            src="/assets/hero/hero-medical.png"
+                            alt="Manufacturing Facility"
                             fill
                             className="object-cover grayscale group-hover:grayscale-0 transition-all duration-1000"
                         />
@@ -78,8 +78,8 @@ export function WhyChooseUs() {
                         <div className="absolute inset-0 bg-gradient-to-t from-bg via-transparent to-transparent opacity-80" />
 
                         <div className="absolute bottom-8 left-8 right-8 bg-surface/90 backdrop-blur border border-border p-6 rounded-2xl shadow-soft transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
-                            <h3 className="text-xl font-bold text-fg mb-2">The Unjha Edge</h3>
-                            <p className="text-sm text-muted font-medium">Being situated right beside the world's largest spice hub gives us a permanent advantage in sourcing the purest, most potent crops before they hit the general market.</p>
+                            <h3 className="text-xl font-bold text-fg mb-2">The Gujarat Advantage</h3>
+                            <p className="text-sm text-muted font-medium">Our strategic manufacturing location enables efficient production and rapid export logistics, providing top-tier clinical supplies without compromise.</p>
                         </div>
                     </motion.div>
 

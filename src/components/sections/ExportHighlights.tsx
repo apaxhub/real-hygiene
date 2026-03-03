@@ -12,10 +12,10 @@ export function ExportHighlights() {
                 <div className="text-center max-w-2xl mx-auto mb-16">
                     <p className="text-[11px] font-bold tracking-widest text-primary uppercase mb-4">Export Infrastructure</p>
                     <h2 className="text-4xl md:text-5xl font-black text-fg mb-6 tracking-tight">
-                        Global Importer Network
+                        Global Healthcare Network
                     </h2>
                     <p className="text-muted text-base">
-                        Every shipment originates from our processing facility in Unjha, ensuring absolute origin control before traversing established cargo routes to 11+ destination markets.
+                        Every shipment originates from our manufacturing facility in Mahesana, ensuring absolute quality control before traversing established cargo routes to global destination hospitals.
                     </p>
                 </div>
 

@@ -3,7 +3,7 @@ import { BrandStory } from "@/components/sections/BrandStory";
 import { siteConfig } from "@/data/siteData";
 
 export const metadata: Metadata = {
-    title: `About Us | ${siteConfig.brandName} — ${siteConfig.location.state}'s Agri Heritage`,
+    title: `About Us | ${siteConfig.brandName} — Medical Manufacturing in ${siteConfig.location.state}`,
     description: siteConfig.description,
 };
 

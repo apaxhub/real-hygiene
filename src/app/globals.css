@@ -55,15 +55,15 @@
    Design Tokens – Minimal Light Theme
    ================================ */
 :root {
-  --color-bg: #F8F6F0;
-  --color-fg: #1C1C1C;
-  --color-primary: #2A5C3D;
-  --color-primary-light: #2A5C3D;
-  /* Using same green to maintain 3-color rule */
-  --color-muted: #5C6B61;
-  --color-border: #EAE7E0;
+  --color-bg: #F4F7FB;
+  --color-fg: #1E293B;
+  --color-primary: #023E8A;
+  --color-primary-light: #0077B6;
+  /* Using same logic to maintain 3-color rule */
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
   --color-surface: #FFFFFF;
-  --color-accent: #1C1C1C;
+  --color-accent: #1E293B;
 }
 
 /* ================================

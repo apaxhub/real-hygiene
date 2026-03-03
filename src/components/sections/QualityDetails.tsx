@@ -18,17 +18,17 @@ export function QualityDetails() {
 
                     <div className="space-y-6 text-muted leading-relaxed">
                         <p>
-                            Exporting agricultural commodities demands rigorous adherence to international standards. At Apaxhub, our quality assurance protocols ensure that our cargo is accepted across USA, EU, Middle East, and APAC markets without friction.
+                            Exporting medical consumables demands rigorous adherence to international standards. At Real Hygiene, our quality assurance protocols ensure that our surgical dressings are accepted across global hospitals without friction.
                         </p>
 
                         <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
                             {[
-                                "Aflatoxin & Ochratoxin Testing",
-                                "Pesticide Residue Analysis (MRL)",
-                                "Heavy Metal Screening",
-                                "Microbiological Testing (Salmonella/E.coli)",
-                                "Moisture Content Optimization",
-                                "ETO / Steam Sterilization Options"
+                                "Bio-burden & Sterility Testing",
+                                "Tensile Strength Analysis",
+                                "Uniform Porosity Screening",
+                                "Hypoallergenic Verification",
+                                "Absorbency Testing",
+                                "ETO Sterilization"
                             ].map((item, i) => (
                                 <li key={i} className="flex items-start gap-3">
                                     <CheckCircle className="h-5 w-5 text-primary shrink-0 mt-0.5" />

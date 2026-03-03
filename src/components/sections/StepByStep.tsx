@@ -5,10 +5,10 @@ import { CheckCircle2, Factory, PackageSearch, PackageCheck, Ship } from "lucide
 
 export function StepByStep() {
     const steps = [
-        { title: "Sourcing from Certified Farms", icon: CheckCircle2, description: "Direct partnerships with farmers ensuring authentic and traceable raw materials." },
-        { title: "Quality Grading & Testing", icon: Factory, description: "State-of-the-art sortex cleaning and stringent QA checks before processing." },
-        { title: "Bulk & Custom Packaging", icon: PackageSearch, description: "Food-grade packaging tailored to buyer specifications and private label needs." },
-        { title: "Documentation & Compliance", icon: PackageCheck, description: "FSSAI, APEDA, Phytosanitary, and customs documentation handled flawlessly." },
+        { title: "Clinical Sourcing", icon: CheckCircle2, description: "Direct partnerships with verified vendors ensuring high-quality and traceable medical-grade materials." },
+        { title: "Quality Control & Sterilization", icon: Factory, description: "State-of-the-art ETO sterilization and stringent bio-burden checks." },
+        { title: "Bulk & Sterile Packaging", icon: PackageSearch, description: "Medical-grade sterile packaging tailored to hospital specifications and OEM needs." },
+        { title: "Documentation & Compliance", icon: PackageCheck, description: "ISO, GMP, CE, and customs documentation handled flawlessly." },
         { title: "Shipping & Delivery", icon: Ship, description: "Reliable freight forwarding ensuring prompt delivery to global ports." },
     ];
 

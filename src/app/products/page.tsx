@@ -5,15 +5,6 @@ import { products, siteConfig } from "@/data/siteData";
 import { SEOTextBlock } from "@/components/sections/SEOTextBlock";
 import Image from "next/image";
 
-const localImages: Record<string, string> = {
-    "whole-spices": "/assets/products/whole-spices.png",
-    "blended-powders": "/assets/products/blended-powders.png",
-    "dehydrated-products": "/assets/products/dehydrated-products.png",
-    "oil-seeds": "/assets/products/oil-seeds.png",
-    "millets-cereals": "/assets/products/millets-cereals.png",
-    "specialty": "/assets/products/specialty.png",
-};
-
 export default function ProductsPage() {
     return (
         <main className="pt-24 bg-bg min-h-screen">
@@ -31,17 +22,16 @@ export default function ProductsPage() {
                             >
                                 <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-primary/5 border border-primary/20 rounded-full mb-8">
                                     <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                                    <span className="text-[10px] font-bold tracking-widest text-primary uppercase">Exclusive Catalog</span>
+                                    <span className="text-[10px] font-bold tracking-widest text-primary uppercase">Product Catalog</span>
                                 </div>
 
                                 <h1 className="text-5xl md:text-6xl lg:text-[80px] font-black text-fg mb-8 tracking-tighter leading-[0.9] font-ibm">
-                                    Export <br /> Class. <br />
-                                    <span className="text-primary italic font-medium">Ingredients.</span>
+                                    Sterile. <br /> Clinical. <br />
+                                    <span className="text-primary italic font-medium">Quality.</span>
                                 </h1>
 
                                 <p className="text-muted text-lg md:text-xl leading-relaxed max-w-lg border-l-2 border-primary/30 pl-6">
-                                    Direct from our heritage processing facilities in Unjha to the world's most demanding markets.
-                                    Discover our FSSAI & APEDA certified agricultural commodities.
+                                    Engineered for safety and clinical performance. Discover our range of medical bandages, surgical dressings, and orthopedic supports designed for global healthcare procurement.
                                 </p>
                             </motion.div>
                         </div>
@@ -58,30 +48,13 @@ export default function ProductsPage() {
                                 className="relative aspect-square md:aspect-[4/3] w-full rounded-[3rem] overflow-hidden border border-border shadow-soft bg-surface z-10"
                             >
                                 <Image
-                                    src="/assets/products/hero-bg.png"
-                                    alt="Premium Spices Abstract"
+                                    src="/assets/products/product-pop.png"
+                                    alt="Sterile Medical Supplies"
                                     fill
                                     className="object-cover"
                                     priority
                                 />
-                                <div className="absolute inset-0 bg-primary/10 mix-blend-color" />
-
-                                {/* Decorative Floating Elements strictly within the hero image */}
-                                <motion.div
-                                    animate={{ y: [0, -15, 0], rotate: [0, 10, 0] }}
-                                    transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                                    className="absolute -top-10 -right-10 w-32 h-32 opacity-90 mix-blend-multiply pointer-events-none hidden md:block"
-                                >
-                                    <Image src="/assets/spices/leaf.png" alt="" fill className="object-contain" />
-                                </motion.div>
-
-                                <motion.div
-                                    animate={{ y: [0, 20, 0], rotate: [0, -15, 0] }}
-                                    transition={{ duration: 8, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                                    className="absolute -bottom-8 -left-8 w-28 h-28 opacity-90 mix-blend-multiply pointer-events-none hidden md:block"
-                                >
-                                    <Image src="/assets/spices/anise.png" alt="" fill className="object-contain" />
-                                </motion.div>
+                                <div className="absolute inset-0 bg-primary/5 mix-blend-color" />
                             </motion.div>
                         </div>
                     </div>
@@ -105,40 +78,13 @@ export default function ProductsPage() {
                 </motion.div>
             </section>
 
-            {/* Static Editorial Catalog Layout (No Parallax, No Sticky) */}
+            {/* Static Editorial Catalog Layout */}
             <section className="bg-bg relative z-20 py-24 md:py-32 overflow-hidden">
-
-                {/* Sprinkled Floating Spices across the entire catalog with proper blending */}
-                <motion.div
-                    animate={{ y: [0, -30, 0], rotate: [0, 15, 0] }}
-                    transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-                    className="absolute top-[5%] right-[5%] w-24 h-24 md:w-40 md:h-40 z-0 hidden lg:block mix-blend-multiply opacity-50 pointer-events-none"
-                >
-                    <Image src="/assets/spices/leaf.png" alt="" fill className="object-contain" />
-                </motion.div>
-
-                <motion.div
-                    animate={{ y: [0, 25, 0], rotate: [0, -20, 0] }}
-                    transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-                    className="absolute top-[40%] left-[2%] w-32 h-32 md:w-56 md:h-56 z-0 hidden lg:block mix-blend-multiply opacity-50 pointer-events-none"
-                >
-                    <Image src="/assets/spices/cinnamon.png" alt="" fill className="object-contain" />
-                </motion.div>
-
-                <motion.div
-                    animate={{ y: [0, -20, 0], rotate: [0, 25, 0] }}
-                    transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-                    className="absolute bottom-[20%] right-[3%] w-20 h-20 md:w-36 md:h-36 z-0 hidden lg:block mix-blend-multiply opacity-50 pointer-events-none"
-                >
-                    <Image src="/assets/spices/anise.png" alt="" fill className="object-contain" />
-                </motion.div>
-
                 <div className="container mx-auto px-4 md:px-8 max-w-7xl relative z-10 space-y-32 md:space-y-48">
                     {products.map((cat, idx) => {
                         const isEven = idx % 2 === 0;
-                        const encodedMessage = encodeURIComponent(`Hello Tattvam Agri Export, I am interested in inquiring about your bulk export rates for ${cat.name}. Please share MRL specs and container pricing.`);
+                        const encodedMessage = encodeURIComponent(`Hello Real Hygiene, I am interested in inquiring about your bulk export rates for ${cat.name}. Please share product specs and container pricing.`);
                         const whatsappLink = `https://wa.me/${siteConfig.contact.whatsapp.replace(/[^0-9]/g, '')}?text=${encodedMessage}`;
-                        const imageSrc = localImages[cat.slug] || localImages["whole-spices"];
 
                         return (
                             <div key={cat.slug} id={cat.slug} className="scroll-mt-32">
@@ -154,7 +100,7 @@ export default function ProductsPage() {
                                             className="relative aspect-[4/3] w-full rounded-[3rem] overflow-hidden border border-border bg-surface block"
                                         >
                                             <Image
-                                                src={imageSrc}
+                                                src={cat.image}
                                                 alt={cat.name}
                                                 fill
                                                 className="object-cover hover:scale-105 transition-transform duration-1000"
@@ -174,7 +120,7 @@ export default function ProductsPage() {
                                             <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-[100px] pointer-events-none" />
 
                                             <p className="text-[10px] font-bold tracking-widest text-primary uppercase mb-6 inline-block bg-primary/5 px-4 py-1.5 rounded-full border border-primary/20">
-                                                0{idx + 1} // Line Item
+                                                0{idx + 1} // Clinical Supply
                                             </p>
 
                                             <h2 className="text-3xl md:text-5xl font-black text-fg mb-6 tracking-tight font-ibm">
@@ -186,7 +132,7 @@ export default function ProductsPage() {
                                             </p>
 
                                             <div className="mb-10">
-                                                <p className="text-[10px] font-bold tracking-widest text-fg/80 uppercase mb-4">Export Inventory</p>
+                                                <p className="text-[10px] font-bold tracking-widest text-fg/80 uppercase mb-4">Key Specifications</p>
                                                 <div className="flex flex-wrap gap-2">
                                                     {cat.items.map((item: string) => (
                                                         <span key={item} className="text-sm font-semibold text-fg bg-bg px-4 py-2 border border-border rounded-xl shadow-sm">
@@ -196,7 +142,7 @@ export default function ProductsPage() {
                                                 </div>
                                             </div>
 
-                                            {/* Static CTA Button (No parallax, simple modern styling) */}
+                                            {/* Static CTA Button */}
                                             <div className="pt-8 border-t border-border">
                                                 <a
                                                     href={whatsappLink}
@@ -219,8 +165,8 @@ export default function ProductsPage() {
             </section>
 
             <SEOTextBlock
-                title="Strict Compliance & Direct Origin Sourcing"
-                content="Our product catalog represents the absolute best of Indian agriculture. Every ounce of spice, seed, and millet shipped by Tattvam Agri Export is processed in a facility adhering to strict HACCP, ISO 22000, and KOSHER food safety frameworks. Our direct farming infrastructure across Mahesana and Unjha allows us to completely bypass traditional market yards, ensuring lower microbiological loads, superior essential oil preservation, and direct-factory pricing for our import partners globally."
+                title="Strict Sterility & Medical-Grade Manufacturing"
+                content="Our product catalog represents the cutting-edge of Indian medical manufacturing. Every bandage and dressing shipped by Real Hygiene Pvt. Ltd. is processed in a facility adhering to strict quality control, ISO 9001 GMP, and Schedule-M standards. Our manufacturing infrastructure in Gujarat allows us to ensure uniform porosity, absolutely hygienic conditions, and bulk capabilities, offering direct-factory supply for hospitals and distributors globally."
                 className="py-24 bg-surface border-t border-border"
             />
 

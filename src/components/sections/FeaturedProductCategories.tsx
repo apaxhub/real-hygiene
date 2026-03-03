@@ -10,15 +10,6 @@ export function FeaturedProductCategories() {
     return (
         <section className="py-24 bg-bg relative overflow-hidden">
 
-            {/* Decorative floating bg elements */}
-            <motion.div
-                animate={{ y: [0, 20, 0], rotate: [0, 5, 0] }}
-                transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute top-10 right-10 w-32 h-32  mix-blend-multiply pointer-events-none lg:block"
-            >
-                <Image src="/assets/spices/cinnamon.png" alt="" fill className="object-contain" />
-            </motion.div>
-
             <div className="container mx-auto px-4 md:px-8 max-w-6xl relative z-10">
 
                 {/* Section Header */}
@@ -28,7 +19,7 @@ export function FeaturedProductCategories() {
                             Premium Export Categories
                         </h2>
                         <p className="text-muted text-lg max-w-xl leading-relaxed">
-                            Certified, traced, and ready for international shipping. Explore our primary export lines sourced directly from Gujarat.
+                            Certified, sterile, and ready for international shipping. Explore our primary export medical supplies sourced directly from Gujarat.
                         </p>
                     </div>
                     <Link href="/products" className="group flex items-center gap-2 text-sm font-bold text-primary hover:text-primary-light transition-colors pb-2">
@@ -56,13 +47,6 @@ export function FeaturedProductCategories() {
 
                                         {/* Background tint on hover based on the 3-color palette */}
                                         <div className="absolute inset-0 bg-gradient-to-br from-bg to-surface opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-
-                                        {/* Decorative Image hint for large cards */}
-                                        {isLarge && (
-                                            <div className="absolute -right-10 -bottom-10 w-64 h-64 opacity-50 mix-blend-multiply group-hover:scale-105 group-hover:opacity-80 transition-all duration-700 pointer-events-none">
-                                                <Image src="/assets/spices/anise.png" alt="Spices" fill className="object-cover" />
-                                            </div>
-                                        )}
 
                                         <div className="relative z-10">
                                             <div className="w-12 h-12 rounded-2xl bg-bg border border-border flex items-center justify-center mb-6 text-primary shadow-sm">

@@ -5,31 +5,31 @@ import { ArrowUpRight } from "lucide-react";
 export function BlogList() {
     const posts = [
         {
-            title: "Understanding Apeda Documentation for Bulk Export",
+            title: "Understanding ISO 9001 GMP Documentation for Bulk Export",
             category: "Compliance",
             date: "Nov 12, 2023",
-            excerpt: "Step-by-step guide to mastering the export documentation for Indian agricultural products...",
+            excerpt: "Step-by-step guide to mastering the export documentation for Indian medical supplies...",
             height: "h-72"
         },
         {
-            title: "Top 5 Indian Spices Driving Global Demand in 2024",
+            title: "Top 5 Clinical Consumables Driving Global Demand in 2024",
             category: "Market Trends",
             date: "Dec 05, 2023",
-            excerpt: "An analysis of cumin, turmeric, and cardamom export volumes across Europe and NA.",
+            excerpt: "An analysis of bandages, gauze, and fixator export volumes across the Middle East and Africa.",
             height: "h-96"
         },
         {
-            title: "Sortex Cleaning vs Manual Grading in Oil Seeds",
+            title: "ETO Sterilization vs Steam Sterilization in Medical Dressings",
             category: "Quality Assurance",
             date: "Jan 18, 2024",
-            excerpt: "Why the shift towards mechanized cleaning is mandatory for European pesticide residue limits.",
+            excerpt: "Why the shift towards advanced sterilization is mandatory for clinical infection control.",
             height: "h-80"
         },
         {
-            title: "How to Choose the Right Freight Forwarder for Perishables",
+            title: "How to Choose the Right Freight Forwarder for Sterile Supplies",
             category: "Logistics",
             date: "Feb 02, 2024",
-            excerpt: "Minimizing transit delays and maintaining temperature control for agricultural cargo.",
+            excerpt: "Minimizing transit delays and maintaining package integrity for medical cargo.",
             height: "h-72"
         }
     ];

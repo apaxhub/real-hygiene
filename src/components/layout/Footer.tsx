@@ -130,7 +130,7 @@ export function Footer() {
                 {/* Bottom Copyright Bar */}
                 <div className="flex flex-col md:flex-row justify-between items-center gap-4 px-6 text-[10px] font-bold tracking-widest text-muted/60 uppercase">
                     <p>&copy; {new Date().getFullYear()} {siteConfig.brandName}. All rights reserved.</p>
-                    <p className="hidden md:block">FSSAI • APEDA • SPICES BOARD REGISTERED</p>
+                    <p className="hidden md:block">ISO 9001 GMP • SCHEDULE-M • CLINICAL GRADE</p>
                 </div>
             </div>
         </footer>

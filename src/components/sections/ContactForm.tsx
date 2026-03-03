@@ -15,10 +15,10 @@ export function ContactForm() {
                         <div>
                             <p className="text-xs font-bold tracking-widest text-primary uppercase mb-3">Get In Touch</p>
                             <h2 className="text-3xl md:text-4xl font-bold text-fg mb-4 leading-tight">
-                                Partner with Tattvam
+                                Partner with {siteConfig.brandName}
                             </h2>
                             <p className="text-muted leading-relaxed">
-                                Looking for a reliable spice exporter? Reach out for bulk pricing, product specs, private label options, or documentation support.
+                                Looking for a reliable medical supplies exporter? Reach out for bulk pricing, clinical specs, or documentation support.
                             </p>
                         </div>
 
@@ -61,7 +61,7 @@ export function ContactForm() {
                         transition={{ duration: 0.6 }}
                         className="lg:col-span-3 bg-bg p-8 md:p-10 rounded-3xl border border-border shadow-soft"
                     >
-                        <h3 className="text-xl font-bold text-fg mb-6">Send an Inquiry</h3>
+                        <h3 className="text-xl font-bold text-fg mb-6">Request Bulk Quote</h3>
                         <form className="space-y-5" onSubmit={(e) => e.preventDefault()}>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
@@ -69,14 +69,14 @@ export function ContactForm() {
                                     <input id="name" type="text" required className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" placeholder="Your full name" />
                                 </div>
                                 <div>
-                                    <label htmlFor="company" className="block text-sm font-medium text-fg mb-1.5">Company Name</label>
-                                    <input id="company" type="text" className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" placeholder="Your company" />
+                                    <label htmlFor="company" className="block text-sm font-medium text-fg mb-1.5">Hospital / Company Name</label>
+                                    <input id="company" type="text" className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" placeholder="Your organization" />
                                 </div>
                             </div>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
                                     <label htmlFor="email" className="block text-sm font-medium text-fg mb-1.5">Work Email *</label>
-                                    <input id="email" type="email" required className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" placeholder="you@company.com" />
+                                    <input id="email" type="email" required className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" placeholder="you@hospital.com" />
                                 </div>
                                 <div>
                                     <label htmlFor="phone" className="block text-sm font-medium text-fg mb-1.5">Phone / WhatsApp</label>
@@ -88,19 +88,19 @@ export function ContactForm() {
                                 <label htmlFor="product" className="block text-sm font-medium text-fg mb-1.5">Product of Interest</label>
                                 <select id="product" className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all">
                                     <option value="">Select a category...</option>
-                                    <option>Whole Spices (Cumin, Ajwain, Coriander, etc.)</option>
-                                    <option>Blended Spices & Powders</option>
-                                    <option>Dehydrated Products</option>
-                                    <option>Oil Seeds (Sesame, Peanuts, etc.)</option>
-                                    <option>Millets & Cereals</option>
-                                    <option>Peanut Butter & Specialties</option>
+                                    <option>Plaster of Paris Bandage</option>
+                                    <option>Elastic Adhesive Bandage</option>
+                                    <option>Chlorhexidine Gauze Dressing</option>
+                                    <option>Cotton Crepe Bandage</option>
+                                    <option>Eye Pad & Combine Dressing</option>
+                                    <option>I.V. Cannula Fixator</option>
                                     <option>Multiple Categories</option>
                                 </select>
                             </div>
 
                             <div>
                                 <label htmlFor="message" className="block text-sm font-medium text-fg mb-1.5">Message *</label>
-                                <textarea id="message" rows={5} required className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all resize-none" placeholder="Please describe the product you need, quantity (MT), destination country, and any specific certifications required..." />
+                                <textarea id="message" rows={5} required className="w-full bg-surface border border-border rounded-xl px-4 py-3 text-fg text-sm placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all resize-none" placeholder="Please describe the hospital supplies you need, quantity desired, destination country, and any specific certifications required..." />
                             </div>
 
                             <Button type="submit" size="lg" className="w-full sm:w-auto rounded-full px-10">

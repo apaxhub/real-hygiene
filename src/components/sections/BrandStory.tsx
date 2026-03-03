@@ -1,9 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Leaf, Award, Globe, Scale } from "lucide-react";
+import { ShieldAlert, Award, Globe, Stethoscope } from "lucide-react";
 import Image from "next/image";
-import { siteConfig, certifications } from "@/data/siteData";
+import { siteConfig } from "@/data/siteData";
 
 export function BrandStory() {
     return (
@@ -22,8 +22,8 @@ export function BrandStory() {
                         <div className="absolute -inset-3 bg-primary/5 rounded-3xl transform -rotate-2" />
                         <div className="relative rounded-3xl overflow-hidden border border-border shadow-soft">
                             <Image
-                                src="/assets/gallery/farm-1.png"
-                                alt="Tattvam Agri Export — Gujarat farm"
+                                src="/assets/hero/hero-medical.png"
+                                alt="Real Hygiene Pvt. Ltd. — Manufacturing Facility"
                                 width={600}
                                 height={650}
                                 className="object-cover w-full h-[480px]"
@@ -48,15 +48,15 @@ export function BrandStory() {
                         <h2 className="text-3xl md:text-5xl font-bold text-fg mb-6 leading-tight">
                             Rooted in {siteConfig.location.state}.
                             <br />
-                            <span className="text-primary">Serving the World.</span>
+                            <span className="text-primary">Serving Healthcare Globally.</span>
                         </h2>
 
                         <div className="space-y-5 text-muted leading-relaxed text-base">
                             <p>
-                                <strong className="text-fg">{siteConfig.brandName}</strong> delivers the purest essence of Indian agricultural produce to global markets.
+                                <strong className="text-fg">{siteConfig.brandName}</strong> delivers sterile, clinical-grade medical consumables to hospitals and distributors worldwide.
                             </p>
                             <p>
-                                We are based in <strong className="text-fg">{siteConfig.location.city}, {siteConfig.location.state}</strong>, {siteConfig.location.nearBy}. This proximity gives us unmatched sourcing depth, real-time market intelligence, and genuine traceability to farm level.
+                                Based in <strong className="text-fg">{siteConfig.location.city}, {siteConfig.location.state}</strong>, our advanced manufacturing facility provides unmatched consistency, uncompromising quality control, and genuine traceability for all our surgical dressings.
                             </p>
                             <p>
                                 {siteConfig.description}
@@ -66,10 +66,10 @@ export function BrandStory() {
                         {/* Values */}
                         <div className="mt-10 space-y-4">
                             {[
-                                { icon: Award, label: "Certified Quality", desc: "FSSAI · HACCP · ISO · KOSHER · Spices Board" },
-                                { icon: Globe, label: "Global Compliance", desc: "Meeting EU, FDA, and GCC import standards" },
-                                { icon: Scale, label: "Ethical Sourcing", desc: "Fair-trade farmer partnerships in Mahesana" },
-                                { icon: Leaf, label: "Natural Products", desc: "No adulteration — genuine Indian origin guaranteed" },
+                                { icon: Award, label: "Certified Quality", desc: "ISO 9001 · GMP · Schedule-M" },
+                                { icon: Globe, label: "Global Compliance", desc: "Meeting international healthcare supply standards" },
+                                { icon: ShieldAlert, label: "Rigorous Control", desc: "Stringent sterility testing in Mahesana" },
+                                { icon: Stethoscope, label: "Clinical Grade", desc: "Absolutely sterile — genuine medical performance guaranteed" },
                             ].map((v) => (
                                 <div key={v.label} className="flex items-start gap-4 p-4 rounded-xl bg-bg border border-border hover:border-primary/30 transition-colors">
                                     <div className="p-2 rounded-lg bg-primary/10 text-primary shrink-0">

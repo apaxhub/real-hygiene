@@ -12,8 +12,8 @@ export default function Home() {
       <WhyChooseUs />
       <ExportHighlights />
       <SEOTextBlock
-        title="India's Premium Agri Export — Backed by Compliance & Traceability"
-        content="Tattvam Agri Export, based in Visnagar, Mahesana, Gujarat, is a certified exporter of premium Indian spices, oil seeds, millets, dehydrated products, and specialty agro commodities. Situated minutes from Unjha — Asia's largest cumin and fennel trading market — we offer unmatched sourcing access, farm-to-port traceability, and reliable bulk supply for global importers. Our products are certified under FSSAI, HACCP, ISO 22000, KOSHER, and Spices Board of India, meeting the stringent import requirements of USA, UK, Canada, UAE, and over 11 countries worldwide."
+        title="Dependable Clinical Bandages & Orthopedic Supplies"
+        content="Real Hygiene Pvt. Ltd., based in GIDC Ranasan, Vijapur, Mahesana, Gujarat, is a trusted manufacturer and exporter of sterile medical bandages, orthopedic supports, and surgical gauze. We offer reliable bulk supply for global hospitals and distributors. Our products are manufactured under rigorous quality controls, meeting the stringent requirements of healthcare facilities across the Middle East, Africa, Asia, and worldwide."
       />
     </main>
   );

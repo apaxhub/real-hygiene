@@ -11,21 +11,20 @@ export function Hero() {
     return (
         <section className="relative min-h-[95vh] w-full flex items-center bg-bg overflow-hidden border-b border-border">
 
-            {/* Decorative floating spices with mix-blend-multiply to remove white background */}
             <motion.div
                 animate={{ y: [0, -15, 0], rotate: [0, 5, 0] }}
                 transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute top-32 left-10 md:left-24 w-24 h-24 pointer-events-none hidden md:block"
+                className="absolute top-32 left-10 md:left-24 w-28 h-28 pointer-events-none hidden md:block"
             >
-                <Image src="/assets/spices/leaf.png" alt="Mint Leaf" fill className="object-contain drop-shadow-sm" />
+                <Image src="/assets/floating/medical_trust_shield.png" alt="Medical Trust Shield" fill className="object-contain drop-shadow-sm mix-blend-multiply" />
             </motion.div>
 
             <motion.div
                 animate={{ y: [0, 20, 0], rotate: [0, -10, 0] }}
                 transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                className="absolute bottom-40 left-1/4 w-32 h-32 opacity-90 mix-blend-multiply pointer-events-none hidden lg:block"
+                className="absolute bottom-40 left-1/4 w-36 h-36 opacity-90 mix-blend-multiply pointer-events-none hidden lg:block"
             >
-                <Image src="/assets/spices/cinnamon.png" alt="Cinnamon" fill className="object-contain drop-shadow-sm" />
+                <Image src="/assets/floating/sleek_stethoscope.png" alt="Clinical Stethoscope" fill className="object-contain drop-shadow-sm" />
             </motion.div>
 
 
@@ -50,9 +49,8 @@ export function Hero() {
                         transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
                         className="text-5xl md:text-6xl lg:text-[72px] font-bold tracking-tight text-fg mb-6 leading-[1.05]"
                     >
-                        Premium Indian
-                        <br />
-                        Agri <span className="text-primary italic font-ibm">Exports.</span>
+                        Sterile Medical &<br />
+                        Orthopedic <span className="text-primary italic font-ibm">Supplies.</span>
                     </motion.h1>
 
                     <motion.p
@@ -61,7 +59,7 @@ export function Hero() {
                         transition={{ duration: 0.8, delay: 0.25 }}
                         className="text-base md:text-lg text-muted mb-10 leading-relaxed"
                     >
-                        Sourcing the finest spices, oil seeds, and millets from the heart of Gujarat. Certified, traceable, and trusted by importers in over 11 countries worldwide.
+                        Exporting Clinical Bandages, Gauze Dressings & Orthopedic Supports Worldwide. Manufactured with precision in Gujarat.
                     </motion.p>
 
                     <motion.div
@@ -72,12 +70,12 @@ export function Hero() {
                     >
                         <Link href="/contact">
                             <Button size="lg" className="bg-primary text-white font-medium hover:bg-primary/90 rounded-full px-8 shadow-soft">
-                                Request a Quote
+                                Get a Quote
                             </Button>
                         </Link>
                         <Link href="/products">
                             <Button size="lg" variant="outline" className="rounded-full px-8 border-border text-fg hover:bg-surface hover:border-fg/50 bg-surface/50 transition-all">
-                                MRL Compliant Specs
+                                Download Product Catalog
                             </Button>
                         </Link>
                     </motion.div>
@@ -90,7 +88,7 @@ export function Hero() {
                         className="mt-14 flex flex-wrap gap-4 items-center pl-2 border-l-2 border-primary/20"
                     >
                         <span className="text-xs text-fg font-bold uppercase tracking-wider">Certifications:</span>
-                        {["FSSAI", "HACCP", "ISO 22000", "KOSHER"].map((cert) => (
+                        {["ISO 9001", "GMP", "Schedule-M"].map((cert) => (
                             <span key={cert} className="text-[11px] font-medium text-muted bg-surface border border-border px-2 py-1 rounded">
                                 {cert}
                             </span>
@@ -107,8 +105,8 @@ export function Hero() {
                 >
                     {/* Beautiful Farm/Spice Field Image */}
                     <Image
-                        src="/assets/hero/hero-field.png"
-                        alt="Gujarat Spice Farms"
+                        src="/assets/hero/hero-medical.png"
+                        alt="Medical Manufacturing Setup"
                         fill
                         className="object-cover"
                         priority
@@ -116,8 +114,8 @@ export function Hero() {
                     <div className="absolute inset-0 bg-fg/10 mix-blend-overlay" />
 
                     <div className="absolute bottom-6 right-6 bg-surface/90 backdrop-blur-md border border-border p-4 rounded-2xl shadow-card">
-                        <p className="text-xs font-bold text-primary uppercase mb-1 tracking-wider">Traceability</p>
-                        <p className="text-sm font-medium text-fg">Direct from Unjha Market Farms</p>
+                        <p className="text-xs font-bold text-primary uppercase mb-1 tracking-wider">Quality Assured</p>
+                        <p className="text-sm font-medium text-fg">Sterile & Hygienic Manufacturing</p>
                     </div>
                 </motion.div>
 

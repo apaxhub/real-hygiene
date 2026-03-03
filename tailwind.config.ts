@@ -10,18 +10,18 @@ const config: Config = {
     extend: {
       colors: {
         // Strict 3-color base palette per user request
-        bg: "#F8F6F0",             // Soft Background (Warm off-white)
-        primary: "#2A5C3D",        // Green (Deep natural forest green)
-        fg: "#1C1C1C",             // Secondary (Very dark grey/charcoal for text)
+        bg: "#F4F7FB",             // Soft Background (Cool light grayish blue)
+        primary: "#023E8A",        // Cool Blue (Deep trustworthy medical blue)
+        fg: "#1E293B",             // Secondary (Slate for text)
         // Utility colors that derive from the 3 main colors to make UI work
         surface: "#FFFFFF",        // Pure white for raised cards
-        border: "#EAE7E0",         // Slightly darker bg for borders
-        muted: "#5C6B61",          // Tinted grey-green for secondary text
+        border: "#E2E8F0",         // Slightly darker bg for borders
+        muted: "#64748B",          // Tinted cool gray for secondary text
       },
       boxShadow: {
-        soft: "0 10px 40px -10px rgba(42, 92, 61, 0.08)",
-        glow: "0 0 30px rgba(42, 92, 61, 0.15)",
-        card: "0 4px 12px rgba(28, 28, 28, 0.04)",
+        soft: "0 10px 40px -10px rgba(2, 62, 138, 0.08)",
+        glow: "0 0 30px rgba(2, 62, 138, 0.15)",
+        card: "0 4px 12px rgba(30, 41, 59, 0.04)",
       },
       fontFamily: {
         inter: ["Inter", "sans-serif"],

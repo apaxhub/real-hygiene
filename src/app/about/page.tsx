@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
-import { BrandStory } from "@/components/sections/BrandStory";
-import { siteConfig } from "@/data/siteData";
+import type { Metadata } from 'next';
+import { BrandStory } from '@/components/sections/BrandStory';
+import { siteConfig } from '@/data/siteData';
 
 export const metadata: Metadata = {
-    title: `About Us | ${siteConfig.brandName} — ${siteConfig.location.state}'s Agri Heritage`,
-    description: siteConfig.description,
+  title: `About Us | ${siteConfig.brandName} — ${siteConfig.location.state}'s Medical Heritage`,
+  description: siteConfig.description,
 };
 
 export default function AboutPage() {
-    return (
-        <main className="pt-24 min-h-screen bg-surface">
-            <BrandStory />
-        </main>
-    );
+  return (
+    <main className="pt-24 min-h-screen bg-surface">
+      <BrandStory />
+    </main>
+  );
 }
